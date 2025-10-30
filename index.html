@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IBT Currency Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="converter-container">
+    <h1>💱 IBT Currency Converter</h1>
+    <p class="subtitle">Convert between Naira and other currencies</p>
+
+    <div class="converter-card">
+      <div class="input-section">
+        <input type="number" id="amount" placeholder="Enter amount" />
+        <select id="fromCurrency"></select>
+      </div>
+
+      <div class="switch">⇅</div>
+
+      <div class="output-section">
+        <input type="text" id="result" readonly />
+        <select id="toCurrency"></select>
+      </div>
+
+      <button id="convertBtn">Convert</button>
+      <p class="timestamp" id="timestamp"></p>
+    </div>
+
+    <div class="history-section">
+      <h2>📜 Conversion History</h2>
+      <table id="historyTable">
+        <thead>
+          <tr>
+            <th>Amount</th>
+            <th>From → To</th>
+            <th>Result</th>
+            <th>Time</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <button id="clearHistory" class="clear-btn">Clear All History</button>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

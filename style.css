@@ -1,0 +1,141 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1b4332, #2d6a4f, #d8f3dc);
+  height: 100%;
+  margin: 0;
+  padding: 30px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.converter-container {
+  background: #fff;
+  color: #222;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  padding: 30px;
+  width: 400px;
+  text-align: center;
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+h1 {
+  color: #1b4332;
+}
+
+.subtitle {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.converter-card {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, select {
+  padding: 10px;
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.switch {
+  font-size: 22px;
+  cursor: pointer;
+  user-select: none;
+  color: #2d6a4f;
+  transition: 0.3s;
+}
+.switch:hover {
+  transform: rotate(180deg);
+}
+
+button {
+  padding: 10px;
+  border: none;
+  background: #1b4332;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #2d6a4f;
+}
+
+.timestamp {
+  font-size: 12px;
+  color: #555;
+  margin-top: 10px;
+}
+
+.history-section {
+  margin-top: 30px;
+  background: #f1f5f2;
+  border-radius: 15px;
+  padding: 15px;
+}
+
+h2 {
+  color: #1b4332;
+  font-size: 18px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  padding: 8px;
+  border-bottom: 1px solid #ccc;
+  font-size: 14px;
+}
+
+th {
+  background-color: #2d6a4f;
+  color: white;
+}
+
+td {
+  color: #222;
+}
+
+.delete-btn {
+  background-color: #d90429;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #ef233c;
+}
+
+.clear-btn {
+  background-color: black;
+  margin-top: 10px;
+  color: white;
+  width: 100%;
+  border-radius: 8px;
+}
+
+.clear-btn:hover {
+  background-color: #333;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
